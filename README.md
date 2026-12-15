@@ -319,7 +319,7 @@ Dashboard components:
 • Category exposure analysis  
 • High-value contract monitoring  
 
-![Supplier Analysis](dashboard_screenshots/supplier_analysis.png)
+![Supplier Analysis](Page3.png)
 
 ---
 
