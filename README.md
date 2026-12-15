@@ -304,8 +304,8 @@ Interactive executive dashboard presenting procurement intelligence metrics.
 - Average contract value
 - Monthly spending trend
 
-![Power BI Dashboard](dashboard_screenshots/powerbi_overview.png)
-
+![Power BI Dashboard 1](Page1.png)
+![Power BI Dashboard 2](Page2.png)
 ---
 
 # Tableau Dashboard
